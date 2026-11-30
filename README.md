@@ -7,6 +7,13 @@ Currently, I'm working towards AZ-104 Microsoft Certified: Azure Administrator A
 
 ## Journey Log
 
+### 2026-11-30
+
+I started and passed the [Microsoft Applied Skills: Secure AI solutions in the cloud](https://learn.microsoft.com/api/credentials/share/en-us/ViktorPapara-4812/AD541C518FA20EE9?sharingId=B05B7E2C4C01EAC5). It's about what threats are new with AI workflows and how one can harden one's Azure AI workflow against them. The threats are 
+- prompt injection (both by user chat input and documents that can contain prompt injection text),
+- data leakage (in the output but also in logs and metrics), and
+- model abuse (when someone tries to generate something that it isn't supposed to generate).
+
 ### 2026-11-23
 
 Today I passed the [Microsoft Applied Skills: Get started with Azure management tasks](https://learn.microsoft.com/api/credentials/share/en-us/ViktorPapara-4812/58E02C531D9D9D76?sharingId=B05B7E2C4C01EAC5)
