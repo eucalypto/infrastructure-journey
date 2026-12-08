@@ -7,6 +7,10 @@ Currently, I'm working towards AZ-104 Microsoft Certified: Azure Administrator A
 
 ## Journey Log
 
+### 2026-12-08
+
+I did the [Lab 02b - Manage Governance via Azure Policy](./Azure/labs/2026-12-08%20Lab%2002b%20-%20Manage%20Governance%20via%20Azure%20Policy)
+
 ### 2026-11-30
 
 I started and passed the [Microsoft Applied Skills: Secure AI solutions in the cloud](https://learn.microsoft.com/api/credentials/share/en-us/ViktorPapara-4812/AD541C518FA20EE9?sharingId=B05B7E2C4C01EAC5). It's about what threats are new with AI workflows and how one can harden one's Azure AI workflow against them. The threats are 
