@@ -7,6 +7,11 @@ Currently, I'm working towards AZ-104 Microsoft Certified: Azure Administrator A
 
 ## Journey Log
 
+
+### 2026-12-11
+
+I did a project: [Deploy my hello-api app in Azure App Services](./Azure/projects/2026-12-11%20Deploy%20hello-api%20in%20Azure%20App%20Services/)
+
 ### 2026-12-08
 
 I did the [Lab 02b - Manage Governance via Azure Policy](./Azure/labs/2026-12-08%20Lab%2002b%20-%20Manage%20Governance%20via%20Azure%20Policy)
